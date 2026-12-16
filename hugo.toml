@@ -1,0 +1,15 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Shyam Tailor'
+
+[[params.links]]
+  name = 'GitHub'
+  url = 'https://github.com/shyam196'
+
+[[params.links]]
+  name = 'Google Scholar'
+  url = 'https://scholar.google.com/citations?user=aJVp0DsAAAAJ&hl=en'
+
+[[params.links]]
+  name = 'LinkedIn'
+  url = 'https://www.linkedin.com/in/shyam-tailor/'
